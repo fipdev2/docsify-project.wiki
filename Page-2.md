@@ -12,6 +12,7 @@
 - Nulla sit amet purus sem. Fusce ornare, metus auctor laoreet pharetra, orci orci pharetra felis, in sollicitudin dolor leo vel massa. Vivamus placerat magna lacinia ante suscipit imperdiet.
 - Nullam luctus tellus eu viverra mattis.
 ````javascript
+    import * as React from 'react'
     function OpenModal (){
          const [modal, setModal] = useState(false);
          return (
