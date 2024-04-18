@@ -11,7 +11,7 @@
 - Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Vivamus rutrum egestas sapien vel ultricies. Vestibulum nec imperdiet felis, sit amet finibus ipsum.
 - Nulla sit amet purus sem. Fusce ornare, metus auctor laoreet pharetra, orci orci pharetra felis, in sollicitudin dolor leo vel massa. Vivamus placerat magna lacinia ante suscipit imperdiet.
 - Nullam luctus tellus eu viverra mattis.
-````react
+````javascript
     function OpenModal (){
          const [modal, setModal] = useState(false);
          return (
